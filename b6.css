@@ -1,0 +1,233 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Times New Roman", serif;
+}
+
+/* ================= HEADER ================= */
+.header {
+    background: rgba(0, 0, 0, 0.85);
+    padding: 20px 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #d4af37;
+    letter-spacing: 2px;
+}
+
+/* MENU BUTTON STYLE */
+.menu a {
+    position: relative;
+    margin-left: 28px;
+    padding: 10px 22px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 15px;
+    border-radius: 30px;
+    transition: 0.35s ease;
+    border: 1px solid transparent;
+}
+
+/* hover */
+.menu a:hover {
+    background: #d4af37;
+    color: #000;
+    box-shadow: 0 5px 15px rgba(212,175,55,0.4);
+}
+
+/* active (Home) */
+.menu a:first-child {
+    background: #d4af37;
+    color: #000;
+}
+
+/* ================= HERO ================= */
+.hero {
+    height: 90vh;
+    background: url("bda3e7d064464cd7f2c9fc4b4ee5de38890ed225.jpg") center/cover no-repeat;
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.65);
+}
+
+.hero-content {
+    position: relative;
+    top: 50%;
+    transform: translateY(-50%);
+    text-align: center;
+    color: #fff;
+    padding: 0 20px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    margin-bottom: 25px;
+    letter-spacing: 2px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 40px;
+    color: #eee;
+}
+
+.hero button {
+    padding: 14px 36px;
+    border-radius: 30px;
+    border: none;
+    background: #d4af37;
+    color: #000;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    background: #fff;
+}
+
+/* ================= FEATURED ================= */
+.featured {
+    padding: 90px 80px;
+    text-align: center;
+    background: #fafafa;
+}
+
+.featured h2 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.line {
+    width: 70px;
+    height: 3px;
+    background: #d4af37;
+    margin: 15px auto 60px;
+}
+
+/* FLEXBOX DISHES */
+.dish-list {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+.dish {
+    width: 260px;
+    height: 260px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 22px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.dish img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.6s ease;
+}
+
+/* hover zoom */
+.dish:hover img {
+    transform: scale(1.15);
+}
+
+/* overlay */
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(0,0,0,0.2),
+        rgba(0,0,0,0.8)
+    );
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    opacity: 0;
+    transition: 0.5s;
+}
+
+.dish:hover .overlay {
+    opacity: 1;
+}
+
+.overlay h3 {
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+.overlay span {
+    margin-top: 12px;
+    font-size: 18px;
+    color: #d4af37;
+}
+
+/* ================= ABOUT ================= */
+.about {
+    background: #111;
+    color: #fff;
+    padding: 90px 20px;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 38px;
+    color: #d4af37;
+    margin-bottom: 30px;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 16px;
+    line-height: 1.9;
+    color: #ddd;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    background: #000;
+    color: #aaa;
+    text-align: center;
+    padding: 22px;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .header {
+        padding: 20px 30px;
+    }
+
+    .menu a {
+        margin-left: 10px;
+        padding: 8px 14px;
+        font-size: 14px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .featured {
+        padding: 60px 20px;
+    }
+}
